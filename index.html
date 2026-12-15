@@ -1328,14 +1328,17 @@
         line-height: 1.7;
         margin: 6px 0 10px;
       }
-      .ba.map tbody th {
-        width: 19%;
-      }
-      .ba.map td.now {
-        width: 27%;
-      }
-      .ba.map td.ai {
-        width: 30%;
+      /* 列幅は PC 幅だけ。スマホ幅（縦積み）にも効くと列が約100pxに細る（2026-12-14 実測） */
+      @media (min-width: 861px) {
+        .ba.map tbody th {
+          width: 19%;
+        }
+        .ba.map td.now {
+          width: 27%;
+        }
+        .ba.map td.ai {
+          width: 30%;
+        }
       }
       .sim + .sim {
         margin-top: 22px;
@@ -1346,7 +1349,7 @@
     <div class="top">
       <div class="wrap">
         <span><b>COMIX</b>　株式会社コミクス</span>
-        <span>2026年12月8日　ご面談用</span>
+        <span>2026年12月16日　ご面談用</span>
       </div>
     </div>
 
